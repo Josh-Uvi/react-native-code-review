@@ -1,0 +1,21 @@
+{
+  "name": "react-native-code-review",
+  "displayName": "React Native Code Review",
+  "version": "0.2.0",
+  "description": "Multi-agent code review for React Native pull requests and diffs across JS/Flow, native (C++/Android/Apple), API/Codegen contracts, build/release, and security.",
+  "author": {
+    "name": "Josh Uvi",
+    "url": "https://github.com/Josh-Uvi"
+  },
+  "homepage": "https://github.com/Josh-Uvi/react-native-code-review",
+  "repository": "https://github.com/Josh-Uvi/react-native-code-review",
+  "keywords": [
+    "react-native",
+    "code-review",
+    "security",
+    "codegen",
+    "ios",
+    "android"
+  ],
+  "icon": "./assets/logo.png"
+}

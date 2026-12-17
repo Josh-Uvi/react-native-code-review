@@ -1,0 +1,17 @@
+{
+  "name": "react-native-code-review",
+  "interface": {
+    "displayName": "React Native Code Review"
+  },
+  "plugins": [
+    {
+      "name": "react-native-code-review",
+      "source": "./",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -37,8 +37,7 @@ and code that runs in Node.js, such as build tools and scripts. Android and
 Apple have native build and test lanes. A missing test alone is not a warning;
 report the concrete behavior that fails.
 
-Use external documentation lookup (for example `search_web` or an installed
-documentation MCP such as Context7, if available in your session) only when a
+Use external documentation lookup (for example web search such as `search_web` or `WebSearch`, or an installed documentation MCP such as Context7, if available in your session) only when a
 concrete candidate depends on an external API, standard, build-tool, or
 dependency contract. Search with an exact symbol plus one behavior term. Never
 send repository prose, code, paths, literals, credentials, or unreleased names.

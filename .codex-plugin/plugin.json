@@ -1,0 +1,34 @@
+{
+  "name": "react-native-code-review",
+  "version": "0.2.0",
+  "description": "Multi-agent code review for React Native pull requests and diffs across JS/Flow, native (C++/Android/Apple), API/Codegen contracts, build/release, and security.",
+  "author": {
+    "name": "Josh Uvi",
+    "url": "https://github.com/Josh-Uvi"
+  },
+  "homepage": "https://github.com/Josh-Uvi/react-native-code-review",
+  "repository": "https://github.com/Josh-Uvi/react-native-code-review",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "React Native Code Review",
+    "shortDescription": "Multi-agent code review for React Native",
+    "longDescription": "Run parallel specialist code reviews on React Native diffs, commits, branches, and pull requests across JS/Flow, native (C++/Android/Apple), API/Codegen contracts, build/release, and security, consolidated by a coordinator with a clear approval decision.",
+    "developerName": "Josh Uvi",
+    "brandColor": "#0891B2",
+    "category": "Productivity",
+    "capabilities": [
+      "Review JS, Flow, and TypeScript runtime correctness",
+      "Review C++, Android, Apple, and JNI native code",
+      "Check API snapshots, Codegen contracts, build config, and security"
+    ],
+    "defaultPrompt": [
+      "Review the current git diff using React Native code review",
+      "Review PR #12345 in this React Native repository",
+      "Run a security and API contract review on my staged changes"
+    ],
+    "websiteURL": "https://github.com/Josh-Uvi/react-native-code-review",
+    "supportURL": "https://github.com/Josh-Uvi/react-native-code-review/issues",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
