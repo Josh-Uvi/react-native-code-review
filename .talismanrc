@@ -1,0 +1,10 @@
+fileignoreconfig:
+- filename: README.md
+  checksum: a88aae354c804392d4846ef4146d8ad61291c4ac55ca2e4875b30898c539562e
+- filename: agents/react-native-review-security.md
+  checksum: 0379339f247c50a7df7594bb80c076c8bf183dc7a2b102ee4c7a949ed14f167c
+- filename: agents/react-native-review-coordinator.md
+  checksum: 23605ff606a4543cef39e6eb3ee8908c547858a12e6c9b0483ad125e3f82808b
+- filename: skills/react-native-code-review/references/shared.md
+  checksum: 79e944fbe864299982c096c6a120f746a4822740b11b0c10967a5ad02f979044
+version: "1.0"
