@@ -6,7 +6,7 @@ fileignoreconfig:
 - filename: skills/react-native-code-review/references/reviewers/coordinator.md
   checksum: 51ef62349a5198f4154972ca21b1bbfec6ae0585652dca9ae6212295ca892eac
 - filename: README.md
-  checksum: 64b2b79a8c7197334139be8e83978062a1d2b25504e95b753f4a23b551a040b9
+  checksum: 43b22f4d30297946caf10daed211c2ee144f50a02eb08364faaeff88c2af1e67
 - filename: skills/react-native-code-review/references/shared.md
   checksum: 637775489d4e39ce02c6370c16b200e7ad9a75416d04b3b6c46ec59e39de8590
 version: "1.0"
