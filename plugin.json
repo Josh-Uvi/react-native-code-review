@@ -1,0 +1,13 @@
+{
+  "name": "react-native-code-review",
+  "displayName": "React Native Code Review",
+  "version": "0.1.0",
+  "logo": "assets/logo.png",
+  "repository": "https://github.com/Josh-Uvi/react-native-code-review",
+  "description": "Multi-agent code review for React Native pull requests and diffs across JS/Flow, native (C++/Android/Apple), API/Codegen contracts, build/release, and security.",
+  "suggestedPrompts": [
+    "Review the current git diff using React Native code review",
+    "Review PR #12345 in this React Native repository",
+    "Run a security and API contract review on my staged changes"
+  ]
+}

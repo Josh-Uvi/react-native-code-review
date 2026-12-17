@@ -1,0 +1,53 @@
+// Default configuration for react-native-code-review.
+// Repositories may override these settings in `.react-native-code-review/config.jsonc`.
+{
+  // Keep signal high by surfacing only critical and warning findings by default.
+  "policy": {
+    "includeSuggestions": false
+    // "maxFindings": 10
+  },
+
+  // Files to skip in addition to the built-in noise filters
+  // (lockfiles, *.min.js, *.map, __snapshots__/*.snap, @generated markers).
+  "noise": {
+    "additionalIgnores": []
+  },
+
+  // Bounded external documentation research during review passes.
+  "research": {
+    "enabled": true,
+    "maxQueries": 8,
+    "resultsPerQuery": 2
+  },
+
+  // Large diffs above these thresholds are split into focused file chunks,
+  // with `react-native-review-contracts` running a cross-cutting pass.
+  "chunk": {
+    "maxChangedLines": 1000,
+    "maxFiles": 20
+  },
+
+  // Specialist reviewers that always run regardless of changed file extensions.
+  "alwaysRun": [
+    "react-native-review-security",
+    "react-native-review-contracts"
+  ],
+
+  // Inline comment directive that suppresses a finding on the same or next line.
+  "ignoreDirective": "react-native-code-review-ignore",
+
+  // HTML marker used when posting or updating a single PR comment (if requested).
+  "commentTag": "react-native-ai-code-reviewer",
+
+  // Optional PR label conventions when reviewing GitHub pull requests.
+  "review": {
+    "trigger": "label",
+    "label": "ai-review",
+    "skipLabel": "ai-review:skip"
+  },
+
+  // A maintainer comment containing this marker indicates review should be skipped.
+  "breakGlass": {
+    "marker": "/skip-review"
+  }
+}
